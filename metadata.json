@@ -1,0 +1,6 @@
+{
+  "name": "塔娃AI · 铁塔企业知识库智能助手",
+  "description": "基于铁塔知识库，融合语义检索与大模型能力，提供智能问答、合规审查、公文写作与多知识库文件检索的企业级AI应用。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #1f2937;
+  }
+}
+
+/* Signature TaWa AI brand gradients */
+.tawa-brand-gradient-text {
+  background: linear-gradient(90deg, #ea4c4c 0%, #e14987 56%, #b252e8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tawa-new-chat-border {
+  position: relative;
+  background: linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(90deg, #f37079 0%, #d465e0 52%, #7f61f5 100%) border-box;
+  border: 1.5px solid transparent;
+}
+
+.tawa-new-chat-border:hover {
+  background: linear-gradient(#fdf8fc, #fdf8fc) padding-box,
+    linear-gradient(90deg, #ea4c5c 0%, #c84fdb 52%, #6658f0 100%) border-box;
+}
+
+.tawa-composer-border {
+  background: linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(90deg, #c686f5 0%, #d96cd6 48%, #8b63f6 100%) border-box;
+  border: 1.5px solid transparent;
+}
+
+.tawa-composer-border:focus-within {
+  background: linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(90deg, #b86df2 0%, #d94fc9 48%, #6c57f5 100%) border-box;
+  box-shadow: 0 8px 30px -8px rgba(139, 99, 246, 0.22);
+}
+
+/* Subtle custom scrollbars for popover & chat */
+.tawa-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.tawa-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.tawa-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+.tawa-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+/* Markdown prose formatting for AI responses */
+.tawa-markdown {
+  line-height: 1.75;
+  color: #1f2937;
+  font-size: 14.5px;
+}
+
+.tawa-markdown p {
+  margin-bottom: 0.75rem;
+}
+
+.tawa-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.tawa-markdown h1,
+.tawa-markdown h2,
+.tawa-markdown h3,
+.tawa-markdown h4 {
+  font-weight: 600;
+  color: #111827;
+  margin-top: 1.15rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.tawa-markdown h2 {
+  font-size: 1.05rem;
+}
+
+.tawa-markdown h3 {
+  font-size: 0.975rem;
+}
+
+.tawa-markdown ul,
+.tawa-markdown ol {
+  margin-bottom: 0.75rem;
+  padding-left: 1.35rem;
+}
+
+.tawa-markdown ul {
+  list-style-type: disc;
+}
+
+.tawa-markdown ol {
+  list-style-type: decimal;
+}
+
+.tawa-markdown li {
+  margin-bottom: 0.3rem;
+}
+
+.tawa-markdown strong {
+  font-weight: 600;
+  color: #111827;
+}
+
+.tawa-markdown code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background-color: #f3f4f6;
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.3rem;
+  color: #4f46e5;
+}
+
+.tawa-markdown pre {
+  background-color: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+}
+
+.tawa-markdown pre code {
+  background: transparent;
+  padding: 0;
+  color: #1e293b;
+  font-size: 0.82rem;
+}
+
+.tawa-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+
+.tawa-markdown th,
+.tawa-markdown td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.tawa-markdown th {
+  background-color: #f9fafb;
+  font-weight: 600;
+  color: #374151;
+}
+
+.tawa-markdown blockquote {
+  margin: 0.75rem 0;
+  padding: 0.65rem 1rem;
+  background-color: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  color: #4b5563;
+}
